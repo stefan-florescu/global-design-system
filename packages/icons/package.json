@@ -35,9 +35,9 @@
   "devDependencies": {
     "@stefan-florescu/eslint-config": "workspace:*",
     "@stefan-florescu/typescript-config": "workspace:*",
-    "@types/react": "^19.2.0",
+    "@types/react": "^19.3.3",
     "eslint": "^9.39.0",
-    "react": "^19.2.0",
+    "react": "^19.3.1",
     "tsup": "^8.5.1",
     "typescript": "~5.9.3"
   },
